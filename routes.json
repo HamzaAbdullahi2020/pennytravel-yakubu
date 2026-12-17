@@ -1,0 +1,18 @@
+{
+  "user": "@Yakubuson",
+  "mode": "any_date_cheapest",
+  "check_every_hours": 6,
+  "hotel": {"enabled": true, "max_per_night": 100, "min_rating": 7.0},
+  "origins": [
+    {"city": "Abuja", "code": "ABV"},
+    {"city": "Lagos", "code": "LOS"},
+    {"city": "Kano", "code": "KAN"}
+  ],
+  "destinations": [
+    {"country": "Saudi Arabia", "cities": [{"city": "Jeddah", "code": "JED"}, {"city": "Riyadh", "code": "RUH"}, {"city": "Madinah", "code": "MED"}]},
+    {"country": "Dubai", "cities": [{"city": "Dubai", "code": "DXB"}]},
+    {"country": "China", "cities": [{"city": "Beijing", "code": "PEK"}, {"city": "Shanghai", "code": "PVG"}, {"city": "Guangzhou", "code": "CAN"}]},
+    {"country": "USA", "cities": [{"city": "New York", "code": "JFK"}, {"city": "Washington", "code": "IAD"}, {"city": "Atlanta", "code": "ATL"}]},
+    {"country": "India", "cities": [{"city": "Delhi", "code": "DEL"}, {"city": "Mumbai", "code": "BOM"}]}
+  ]
+}
